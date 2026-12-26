@@ -3,8 +3,11 @@ from . models import order,orderedItem
 from products.models import product as Product
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
+from django.views.decorators.cache import never_cache
 
 # Create your views here.
+@login_required(login_url='account')
+@never_cache
 def show_cart(request):
     user = request.user
     customer = user.customer_profile
@@ -15,12 +18,14 @@ def show_cart(request):
     context= {'cart':cart_obj}
     return render(request,'cart.html',context)
 
+@login_required(login_url='account')
 def remove_item_from_cart(request,pk):
     item = orderedItem.objects.get(pk=pk)
     if item:
         item.delete()
     return redirect('cart')
 
+@login_required(login_url='account')
 def checkout_cart(request):
     if request.POST:
         try:

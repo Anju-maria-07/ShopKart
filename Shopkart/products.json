@@ -1,0 +1,86 @@
+[
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "title": "Dumbells packs",
+    "price": 256.0,
+    "description": "Lifelong PVC Hex Dumbbells Pack of 2 Color for Home Gym Equipment Fitness Barbell",
+    "image": "media/dumbells.webp",
+    "priority": 6,
+    "delete_status": 1,
+    "created_at": "2026-09-17T13:18:47.072Z",
+    "updated_at": "2026-09-18T19:27:29.948Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "title": "Whey Protein",
+    "price": 8000.0,
+    "description": "Boost your workout with Muscleblaze Biozyme Gold Whey Protein Isolate. Packed with 4.4lbs of pure protein, it's perfect for muscle recovery and growth.\r\nLess\r\nBrand\r\nMuscleBlaze\r\nForm\r\nPowder\r\nFlavour\r\nChocolate",
+    "image": "media/protein_powdwe.jpg",
+    "priority": 1,
+    "delete_status": 1,
+    "created_at": "2026-09-17T13:20:38.691Z",
+    "updated_at": "2026-09-18T19:27:18.479Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "title": "Nike Revolution 8 Men's Road Running Shoes",
+    "price": 1999.0,
+    "description": "Nike Revolution 8 Men's Road Running Shoes",
+    "image": "media/shoes.webp",
+    "priority": 5,
+    "delete_status": 1,
+    "created_at": "2026-09-18T10:14:55.300Z",
+    "updated_at": "2026-09-18T19:27:10.597Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "title": "Nivia Trainer Synthetic Football",
+    "price": 856.0,
+    "description": "Nivia Trainer Synthetic Football",
+    "image": "media/ball.webp",
+    "priority": 4,
+    "delete_status": 1,
+    "created_at": "2026-09-18T10:15:44.786Z",
+    "updated_at": "2026-09-18T19:26:56.168Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "title": "Badminton Racket",
+    "price": 450.0,
+    "description": "Perfly by Decathlon Adult Badminton Racket BR 100",
+    "image": "media/badminton_bat.webp",
+    "priority": 3,
+    "delete_status": 1,
+    "created_at": "2026-09-18T10:17:52.300Z",
+    "updated_at": "2026-09-18T19:26:40.246Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "title": "SG Test Elbow Guard",
+    "price": 356.0,
+    "description": "SG Test Elbow Guard",
+    "image": "media/yelbow_guard.webp",
+    "priority": 2,
+    "delete_status": 1,
+    "created_at": "2026-09-18T10:18:16.704Z",
+    "updated_at": "2026-09-18T19:26:21.853Z"
+  }
+}
+]

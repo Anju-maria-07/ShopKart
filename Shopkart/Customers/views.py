@@ -8,6 +8,7 @@ from django.contrib.auth import authenticate,login, logout
 def sign_out(request):
     logout(request)
     return redirect('home')
+
 def show_account(request):
     context = {}
     if request.POST and 'register' in request.POST:
@@ -44,6 +45,7 @@ def show_account(request):
         user = authenticate(username=username, password=password)
         if user:
             login(request,user)
+            return redirect('home')
         else:
             messages.error(request,'invalid user details')
     return render(request,'account.html', context)

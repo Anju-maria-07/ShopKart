@@ -100,9 +100,15 @@ p{
     min-width: 200px;
     margin-bottom: 50px;
     transition: transform 0.5s;
+    display:flex;
+    flex-direction:column;
 }
 .col-4 img{
-    width: 100%;
+    width: 220px;
+    height:220px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto;
 }
 .title{
     text-align: center;
